@@ -1,0 +1,11 @@
+# Node.js
+node_modules/
+dist/
+.env
+
+# React
+todo-frontend/node_modules/
+todo-frontend/build/
+
+# OS
+.DS_Store
